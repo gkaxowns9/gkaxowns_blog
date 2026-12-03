@@ -11,7 +11,8 @@ import rehypeKatex from "rehype-katex";
 import "katex/dist/katex.min.css";
 
 import { ArrowLeft, Calendar } from 'lucide-react';
-import { getAllPosts, formatDate } from '../utils/postParser';
+import { formatDate } from '../utils/postParser';
+import { getAllPosts } from '../utils/posts';
 
 // Helper to strip markdown for meta description
 function getMetaDescription(content: string): string {

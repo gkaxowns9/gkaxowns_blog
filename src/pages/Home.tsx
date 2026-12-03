@@ -2,7 +2,8 @@ import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Search, Calendar, Inbox } from 'lucide-react';
-import { getAllPosts, formatDate } from '../utils/postParser';
+import { formatDate } from '../utils/postParser';
+import { getAllPosts } from '../utils/posts';
 
 // Excerpt generator to strip markdown formatting
 function getExcerpt(content: string, maxLength = 120): string {
