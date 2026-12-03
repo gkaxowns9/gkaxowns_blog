@@ -48,7 +48,7 @@ function App() {
       <main style={{ flexGrow: 1 }}>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/post/:slug" element={<PostDetail />} />
+          <Route path="/posts/:slug" element={<PostDetail />} />
         </Routes>
       </main>
 

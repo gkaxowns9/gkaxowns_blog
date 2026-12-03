@@ -4,7 +4,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import prerender from '@prerenderer/rollup-plugin';
 import Sitemap from 'vite-plugin-sitemap';
-import { parseMarkdown } from './src/utils/postParser';
+import { parseMarkdown } from './src/utils/postParser.ts';
 
 const postsDir = path.join(import.meta.dirname, 'public', 'posts');
 const postRoutes = fs.readdirSync(postsDir)
