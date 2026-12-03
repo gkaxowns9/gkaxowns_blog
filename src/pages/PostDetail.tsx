@@ -199,7 +199,7 @@ export default function PostDetail() {
           {/* Post Navigation */}
           <nav className="post-navigation">
             {prevPost ? (
-              <Link to={`/post/${prevPost.slug}`} className="nav-link-card">
+              <Link to={`/posts/${prevPost.slug}`} className="nav-link-card">
                 <span className="nav-link-label">이전 글</span>
                 <span className="nav-link-title">{prevPost.title}</span>
               </Link>
@@ -208,7 +208,7 @@ export default function PostDetail() {
             )}
 
             {nextPost ? (
-              <Link to={`/post/${nextPost.slug}`} className="nav-link-card next">
+              <Link to={`/posts/${nextPost.slug}`} className="nav-link-card next">
                 <span className="nav-link-label">다음 글</span>
                 <span className="nav-link-title">{nextPost.title}</span>
               </Link>

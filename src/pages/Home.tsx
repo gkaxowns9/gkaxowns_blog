@@ -95,7 +95,7 @@ export default function Home() {
                     {post.date ? formatDate(post.date) : '날짜 없음'}
                   </span>
                 </div>
-                <Link to={`/post/${post.slug}`} key={post.slug}>
+                <Link to={`/posts/${post.slug}`} key={post.slug}>
                   <h2 className="post-card-title">{post.title}</h2>
                   <p className="post-card-excerpt">
                     {getExcerpt(post.content)}

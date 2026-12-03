@@ -11,7 +11,7 @@ const postRoutes = fs.readdirSync(postsDir)
   .filter(fileName => fileName.endsWith('.md'))
   .map(fileName => parseMarkdown(fileName, fs.readFileSync(path.join(postsDir, fileName), 'utf8')))
   .filter(post => post.status === '정리 완료')
-  .map(post => `/post/${post.slug}`);
+  .map(post => `/posts/${post.slug}`);
 
 const prerenderOptions = {
   routes: postRoutes,
