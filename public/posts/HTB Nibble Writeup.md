@@ -1,6 +1,6 @@
 ---
 title: "[HTB] Nibble Writeup"
-date: "2026-10-30T19:54:00"
+date: "2026-11-03T15:54:00"
 status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Linux", "Write-up"]
 ---
