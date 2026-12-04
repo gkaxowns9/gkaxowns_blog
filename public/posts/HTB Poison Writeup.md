@@ -94,4 +94,5 @@ tags: ["HTB", "침투", "Kali", "Security", "Linux", "Write-up"]
 
 - [\[Linux\] 로컬/서버간 파일 전송 (scp)](https://stevenkim1217.tistory.com/entry/%EB%A6%AC%EB%88%85%EC%8A%A4-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%A1%9C%EC%BB%AC%EC%84%9C%EB%B2%84%EA%B0%84-%ED%8C%8C%EC%9D%BC-%EC%A0%84%EC%86%A1-scp)
 - [5800,5801,5900,5901 - VNC 침투 테스트 - HackTricks](https://hacktricks.wiki/ko/network-services-pentesting/pentesting-vnc.html)
--
+- <https://github.com/h4md153v63n/CTFs/blob/main/01_HTB/13_Poison.md>
+- [SSH 포트 포워딩이란? 터널링 원리와 활용법 정리](https://betwe.tistory.com/entry/SSH-%ED%8F%AC%ED%8A%B8-%ED%8F%AC%EC%9B%8C%EB%94%A9%EC%9D%B4%EB%9E%80-%ED%84%B0%EB%84%90%EB%A7%81-%EC%9B%90%EB%A6%AC%EC%99%80-%ED%99%9C%EC%9A%A9%EB%B2%95-%EC%A0%95%EB%A6%AC)
