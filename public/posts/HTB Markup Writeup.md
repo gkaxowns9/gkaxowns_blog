@@ -72,7 +72,7 @@ tags: ["HTB", "침투", "Kali", "Security", "Windows", "Write-up"]
 
 ![](./images/image_mxapc1i1_wg38.png)
 
-* bat 스크립트 파일을 그냥 덮어써서 `nc64.exe`로 리버스쉘이 열리게 함
+* bat 스크립트 파일을 그냥 덮어써서 `nc.exe`로 리버스쉘이 열리게 함
 
 ![](./images/image_mxaq489n_7k18.png)
 
