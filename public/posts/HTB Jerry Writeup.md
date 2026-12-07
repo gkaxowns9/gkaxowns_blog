@@ -23,7 +23,7 @@ tags: ["HTB", "침투", "Kali", "Security", "Windows", "Write-up"]
 
 ![???????????????????????????? 드림핵 문제도 이정도는 아닌데](./images/image_mxbhdjio_7ch9.png)
 
-- 아무튼 로그인에 성공하였으니 웹쉘을 `msfvenom`으로 생성해 업로드
+- 아무튼 로그인에 성공하였으니 `msfvenom`으로 웹쉘을 생성해 업로드
 
 ![](./images/image_mxbivgdm_mnbo.png)
 
