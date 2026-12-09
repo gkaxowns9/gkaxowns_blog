@@ -46,7 +46,7 @@ tags: ["HTB", "침투", "Kali", "Security", "Windows", "Active Directory", "Writ
 
 ![](./images/image_mxcpg81h_6fvm.png)
 
-- 커버로스팅으로 `Administor`의 해시를 획득
+- 커버로스팅으로 `Adminisrator`의 해시를 획득
 
 ![](./images/image_mxcpzzbs_k8f0.png)
 
