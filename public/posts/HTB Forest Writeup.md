@@ -63,7 +63,7 @@ tags: ["HTB", "침투", "Kali", "Security", "Windows", "Active Directory", "Writ
 
 ![](./images/image_mxgu2i3u_fv0t.png)
 
-- 이와 같은 공격을 커버로스팅이라 하는 것을 알게 됨
+- 쉘을 이용하여 `whoami /groups`로 현재 계정이 속한 그룹 열거
 
 ![](./images/image_mxh53jv6_fof7.png)
 
