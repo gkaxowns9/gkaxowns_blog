@@ -1,6 +1,6 @@
 ---
 title: "[HTB] Netmon Writeup"
-date: "2026-11-08T00:33:00"
+date: "2026-12-08T00:33:00"
 status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Windows", "Write-up"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "[HTB] Markup Writeup"
-date: "2026-11-04T19:53:00"
+date: "2026-12-04T19:53:00"
 status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Windows", "Write-up"]
 ---

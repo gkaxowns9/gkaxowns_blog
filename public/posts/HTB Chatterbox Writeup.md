@@ -1,8 +1,8 @@
 ---
-title: "[HTB] Jerry Writeup"
-date: "2026-11-06T15:05:00"
+title: "[HTB] Chatterbox Writeup"
+date: "2026-12-09T03:05:00"
 status: "정리 완료"
-tags: ["HTB", "침투", "Kali", "Security", "Windows", "Active Directory", "Write-up"]
+tags: ["HTB", "침투", "Kali", "Security", "Windows", "Write-up"]
 ---
 ## 풀이
 

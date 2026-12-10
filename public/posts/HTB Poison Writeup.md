@@ -1,6 +1,6 @@
 ---
 title: "[HTB] SolidState Writeup"
-date: "2026-11-04T02:15:00"
+date: "2026-12-04T02:15:00"
 status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Linux", "Write-up"]
 ---

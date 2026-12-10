@@ -1,6 +1,6 @@
 ---
 title: "[HTB] Jerry Writeup"
-date: "2026-11-06T15:05:00"
+date: "2026-12-06T15:05:00"
 status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Windows", "Write-up"]
 ---

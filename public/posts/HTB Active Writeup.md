@@ -1,6 +1,6 @@
 ---
 title: "[HTB] Active Writeup"
-date: "2026-11-06T17:01:00"
+date: "2026-12-06T17:01:00"
 status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Windows", "Active Directory", "Write-up"]
 ---
