@@ -1,7 +1,7 @@
 ---
 title: "[HTB] Return Writeup"
 date: "2026-12-12T02:53:00"
-status: "풀이 중"
+status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Windows", "Active Directory", "Write-up"]
 ---
 ## 풀이
@@ -93,4 +93,8 @@ tags: ["HTB", "침투", "Kali", "Security", "Windows", "Active Directory", "Writ
 
 ## References
 
--
+- [HTB - Return 풀이](https://claude97.tistory.com/entry/HTB-8)
+- [Server Operators | 펜테스트 위키](https://www.pentestwiki.com/privilege-escalation/active-directory/server-operators)
+- [정보 수집 - 파워쉘 | 레드팀 플레이북](https://www.xn--hy1b43d247a.com/enumeration/powershell)
+- [sc.exe 명령어 (Windows Service 명령어)](https://m.blog.naver.com/wwwkasa/80150878438)
+- [common/evil-winrm (한국어) - Nix](https://nix.reinhart1010.id/ko/common/evil-winrm.html)
