@@ -1,7 +1,7 @@
 ---
 title: "[HTB] Querier Writeup"
-date: "2026-12-12T06:21:00"
-status: "풀이 중"
+date: "2026-12-15T06:21:00"
+status: "정리 완료"
 tags: ["HTB", "침투", "Kali", "Security", "Windows", "MS SQL", "Write-up"]
 ---
 ## 풀이
@@ -24,41 +24,75 @@ tags: ["HTB", "침투", "Kali", "Security", "Windows", "MS SQL", "Write-up"]
 
 ![](./images/image_mxjjzr94_3g5d.png)
 
-* 혹시 몰라서 유저이름을 검증해 보니 맞음
+* sql 서버 로그인 성공
 
-- rpc anonymous 접속이 되는 것을 확인
+![](./images/image_mxoeppxd_gdcg.png)
 
-* 하지만 권한이 부족하여 열거는 진행하지 못함
-* 웹사이트로 다시 돌아가서 서버 주소가 수정이 되는 것을 보고 Kali로 변경
+- 열거 및 쉘 권한을 확인해 봤으나 안됨
 
-- 389 포트를 열고 기다리는 password처럼 보이는 `1edFg43012!!`를 얻음
+![](./images/image_mxoh4qon_uhzb.png)
 
-* 389는 원래 ldap 포트이므로 `evil-winrm`으로 로그인될 거라 생각
+* `Responder`로 ntlm 챌린지 탈취 시도
+
+![](./images/image_mxohx2h6_njf9.png)
+
+![](./images/image_mxohxbjo_y8l2.png)
+
+* 성공
+
+![](./images/image_mxohxs6w_wdat.png)
+
+- 모드 5600으로 해시크랙
+
+![](./images/image_mxoksl38_tvi6.png)
+
+* 얻은 비밀번호로 sql 로그인
+
+![](./images/image_mxoktgvr_556d.png)
 
 - 성공
 
-* 그룹을 열거해보니 `Server Operators`라는 뭔가 권한이 높아보이는 그룹이 있음
+* 쉘 명령도 잘 실행되는 것을 확인
 
-- 찾아보니 서비스의 바이너리 경로를 변경하여 LPE가 가능하다고 함
+![](./images/image_mxokw3zw_hyz4.png)
 
-* 프로세스 열거
+- 리버스쉘을 위해 `nc.exe` 업로드
 
-- 접근 권한이 있는 프로세스 확인
+![](./images/image_mxokyzdo_r9xi.png)
 
-* 프로세스 정보 열거
+* 리버스쉘 연결
 
-- 리버스쉘을 열 생각이라 `nc.exe`도 다운
+![](./images/image_mxol499y_66og.png)
 
-* 바이너리 경로가 수정된 것을 확인
+![](./images/image_mxol4ijl_hnts.png)
 
-- 재시작하니 리버스쉘이 연결된 것을 확인
+- 권한을 열거해보니 `SeImpersonatePrivilege`가 있음
 
-* 리버스쉘이 얼마 가지 못하기에 빠르게 플래그 확인
+![](./images/image_mxolg9h7_lch1.png)
+
+* `GodPotato` 업로드
+
+![](./images/image_mxolpai6_g8tx.png)
+
+- 실행하여 권한 상승 시도
+
+![](./images/image_mxolt6zv_6xbv.png)
+
+* `system` 권한으로 리버스쉘이 열린 것을 확인
+
+![](./images/image_mxoltkx8_mdmx.png)
+
+- 플래그 확인
+
+![](./images/image_mxoqpopn_og15.png)
 
 - 플래그 제출
+
+![](./images/image_mxotk0by_dsk3.png)
 
 ## References
 
 - [HTB Querier machine 과정정리](https://write3448.tistory.com/entry/HTB-Querier-machine-%EA%B3%BC%EC%A0%95%EC%A0%95%EB%A6%AC)
 - <https://github.com/decalage2/oletools/wiki/olevba>
-- <https://www.google.com/search?q=impacket-mssqlclient&sourceid=chrome&ie=UTF-8>
+- [1433 - MSSQL 침투 테스트 - Microsoft SQL Server - HackTricks](https://hacktricks.wiki/ko/network-services-pentesting/pentesting-mssql-microsoft-sql-server/index.html#%EC%9A%B4%EC%98%81-%EC%B2%B4%EC%A0%9C-%EB%AA%85%EB%A0%B9-%EC%8B%A4%ED%96%89)
+- [1433 - mssql | 펜테스트 위키](https://pentestwiki.com/post-exploit/protocols/1433-mssql#xp-cmdshell)
