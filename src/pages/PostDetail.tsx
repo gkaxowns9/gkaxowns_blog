@@ -33,7 +33,8 @@ export default function PostDetail() {
   // Load posts
   const { post, prevPost, nextPost } = useMemo(() => {
     const allPosts = getAllPosts().filter(p => p.status === '정리 완료');
-    const currentIndex = allPosts.findIndex(p => p.slug === slug);
+    const normalizedSlug = slug?.toLowerCase();
+    const currentIndex = allPosts.findIndex(p => p.slug.toLowerCase() === normalizedSlug);
     
     if (currentIndex === -1) {
       return { post: null, prevPost: null, nextPost: null };
